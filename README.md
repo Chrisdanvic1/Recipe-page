@@ -24,8 +24,8 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [](https://github.com/Chrisdanvic1/Recipe-page.git)
+- Live Site URL: [](https://chrisdanvic1.github.io/Recipe-page/)
 
 ## My process
   Overall i just had fun while doing what i love, though i encountered some issues but with research and a passion to complete the challenge for myself, to grow, to learn just made it look somewhat easy 
