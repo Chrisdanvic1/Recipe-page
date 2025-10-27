@@ -1,0 +1,480 @@
+@media (min-width: 100px) {
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'outfit';
+    letter-spacing: 0.5px;
+}
+
+.contain {
+    border: 1px solid white;
+    background: white;
+    min-width: 50px;
+    max-width: 480px;
+}
+
+img {
+    height: auto;
+    max-width: 100%;
+}
+
+.main p{
+    white-space: normal;
+    word-wrap: break-word;
+    font-family: 'Young Serif';
+    font-weight: bold;
+    font-size: 35px;
+    margin-top: 15px;
+    margin-bottom: -10px;
+    padding: 20px 20px;
+}
+
+.sub-main p{
+    opacity: 0.7;
+    font-family: outfit;
+    font-weight: 500;
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+    padding: 10px 10px;
+}
+
+.prepare {
+    border: 1px solid hsl(30, 54%, 90%);
+    background: hsl(30, 54%, 90%);
+    border-radius: 15px;
+    padding: 15px;
+    width: auto;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.time ul {
+    padding: 20px;
+}
+
+.time b {
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.time li {
+    font-size: 20px;
+    padding: 10px;
+    font-weight: 500;
+    opacity: 0.7;
+}
+
+ul li::marker {
+    color: hsl(332, 51%, 32%);
+    font-size: 1.2rem;
+}
+
+.prep {
+    color: hsl(332, 51%, 32%);
+    font-weight: bold;
+    font-size: 25px;
+    padding: 10px;
+}
+
+.ingredients {
+    margin: 25px;
+}
+
+.ingredients p {
+    font-family: 'Young Serif';
+    color: hsl(14, 45%, 36%);
+    font-size: 35px;
+    font-weight: 900;
+}
+
+.ingredients ul {
+    margin-left: 20px;
+}
+
+ul.ingre li {
+    padding-left: 1rem;
+}
+
+.ingredients ul li {
+    font-size: 20px;
+    padding: 8px;
+    opacity: 0.7;
+}
+
+.first {
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.instructions p {
+    font-family: 'Young Serif';
+    font-weight: bold;
+    font-size: 35px;
+    padding: 10px;
+    color: hsl(14, 45%, 36%);
+    margin-left: 20px;
+}
+
+.instructions {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.instructions li {
+    font-size: 20px;
+    opacity: 0.7;
+    margin-left: 50px;
+}
+
+.instructions b {
+    font-size: 20px;
+}
+
+ol li::marker {
+    color: hsl(14, 45%, 36%);
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+ol li {
+    padding: 15px;
+}
+
+.nutrition {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.high {
+    font-family: 'Young Serif';
+    color: hsl(14, 45%, 36%);
+    font-size: 35px;
+    font-weight: 900;
+    margin-left: 50px;
+}
+
+.nutrition {
+    font-size: 20px;
+}
+
+.low {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    opacity: 0.7;
+    margin-left: 50px;
+}
+
+.b1,
+.b2,
+.b3,
+.b4 {
+    padding: 50px;
+    color: hsl(14, 45%, 36%);
+}
+
+.marg {
+    margin: 15px;
+    opacity: 0.7;
+    margin-left: 50px;
+    width: auto;
+}
+
+.marg1 {
+    margin: 15px;
+    margin-bottom: 35px;
+    opacity: 0.7;
+    margin-left: 50px;
+    width: auto;
+}
+
+.last {
+    margin-left: 25px;
+    margin-right: 25px;
+}
+
+.b1 {
+    padding-left: 110px;
+}
+
+.b2 {
+    padding-left: 128px;
+}
+
+.b3 {
+    padding-left: 118px;
+}
+
+.b4 {
+    padding-left: 152px;
+}
+}
+
+@media (min-width: 500px) {
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: hsl(30, 54%, 90%);
+    font-family: outfit;
+}
+
+.contain {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    border: 1px solid white;
+    border-radius: 15px;
+    background: white;
+    min-width: 50px;
+    max-width: 900px;
+    padding: 1.5rem;
+}
+
+img {
+    height: auto;
+    border-radius: 10px;
+    width: 100%;
+}
+
+.main p{
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.sub-main p{
+    opacity: 0.5;
+    font-family: outfit;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.time {
+    margin-top: -30px;
+    font-family: Outfit;
+}
+
+.time li {
+    margin-left: 30px;
+    font-size: 20px;
+    padding: 10px;
+    font-weight: 500;
+    opacity: 0.7;
+}
+
+.time b {
+    font-size: 20px;
+    font-weight: bolder
+}
+.prep {
+    color: hsl(332, 51%, 32%);
+    font-weight: bold;
+    font-size: 25px;
+    padding: 10px;
+    font-family: Outfit;
+    margin: 10px;
+}
+
+.ingredients {
+    margin: 25px;
+}
+
+.ingredients p {
+    font-family: 'Young Serif';
+    color: hsl(14, 45%, 36%);
+    font-size: 40px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.ingredients ul {
+    margin-left: 25px;
+    font-size: 100px;
+}
+
+ul.ingre li {
+    padding-left: 1rem;
+    font-size: 1rem;
+}
+
+.ingredients ul li {
+    font-size: 23px;
+    padding: 8px;
+    opacity: 0.7;
+}
+
+.first {
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.instructions p {
+    font-family: 'Young Serif';
+    font-weight: bold;
+    font-size: 35px;
+    padding: 10px;
+    color: hsl(14, 45%, 36%);
+    margin-left: 20px;
+}
+
+.instructions {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.instructions li {
+    font-size: 20px;
+    opacity: 0.7;
+    margin-left: 50px;
+}
+
+.instructions b {
+    font-size: 20px;
+}
+
+ol li::marker {
+    color: hsl(14, 45%, 36%);
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+ol li {
+    padding: 15px;
+}
+
+.nutrition {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.high {
+    font-family: 'Young Serif';
+    color: hsl(14, 45%, 36%);
+    font-size: 35px;
+    font-weight: 900;
+    margin-left: 50px;
+}
+
+.nutrition {
+    font-size: 20px;
+}
+
+.low {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    opacity: 0.7;
+    margin-left: 50px;
+}
+
+.b1,
+.b2,
+.b3,
+.b4 {
+    padding: 50px;
+    color: hsl(14, 45%, 36%);
+}
+
+.marg {
+    margin: 15px;
+    opacity: 0.7;
+    margin-left: 50px;
+    width: auto;
+    padding-left: 20px;
+}
+
+.marg1 {
+    margin: 15px;
+    margin-bottom: 35px;
+    opacity: 0.7;
+    margin-left: 50px;
+    width: auto;
+    padding-left: 20px;
+}
+
+.last {
+    margin-left: 25px;
+    margin-right: 25px;
+}
+
+.b1 {
+    padding-left: 400px;
+}
+
+.b2 {
+    padding-left: 419px;
+}
+
+.b3 {
+    padding-left: 409px;
+}
+
+.b4 {
+    padding-left: 443px;
+}
+}
+
+@media (max-width: 765px) {
+    .b1 {
+    padding-left: 200px;
+}
+
+.b2 {
+    padding-left: 219px;
+}
+
+.b3 {
+    padding-left: 209px;
+}
+
+.b4 {
+    padding-left: 243px;
+}
+    
+}
+
+@media (max-width: 539px) {
+    .b1 {
+    padding-left: 150px;
+}
+
+.b2 {
+    padding-left: 169px;
+}
+
+.b3 {
+    padding-left: 159px;
+}
+
+.b4 {
+    padding-left: 193px;
+}
+    
+}
+
+@media (max-width: 420px) {
+    .b1 {
+    padding-left: 40px;
+}
+
+.b2 {
+    padding-left: 59px;
+}
+
+.b3 {
+    padding-left: 49px;
+}
+
+.b4 {
+    padding-left: 82px;
+}
+    
+}
